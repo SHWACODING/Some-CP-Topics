@@ -1,0 +1,27 @@
+# depslib dependency file v1.0
+1751156419 source:d:\programming languages\c++\learning & projects\youtube\mostfa saad\dynamic programming\dp_master\main.cpp
+	<set>
+	<map>
+	<list>
+	<iomanip>
+	<cmath>
+	<string>
+	<vector>
+	<queue>
+	<stack>
+	<complex>
+	<sstream>
+	<iostream>
+	<fstream>
+	<algorithm>
+	<numeric>
+	<utility>
+	<functional>
+	<stdio.h>
+	<assert.h>
+	<memory.h>
+
+1752784738 source:d:\programming languages\cpp\workshops\youtube\mostfa saad\dynamic programming\dp_master\main.cpp
+	<bits/stdc++.h>
+	<bits/stdc++.h>
+
